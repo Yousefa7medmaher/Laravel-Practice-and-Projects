@@ -1,8 +1,8 @@
-# 🎓 Education Platform API
+<p align="center"><img src="./.github/assets/header.svg" width="100%" alt="Education platform API. Courses, lectures, quizzes and labs for students and instructors, served by a Laravel REST API."/></p>
 
 A comprehensive education platform backend built with Laravel, providing seamless course management, user authentication, and content delivery through an intuitive RESTful API.
 
-## ✨ Key Features
+## <img src="./.github/assets/icon-features.svg" width="30" align="top" alt=""/> Key Features
 
 - **Robust Authentication System**: Secure user registration, login, and profile management
 - **Multi-role Access Control**: Dedicated functionality for students, instructors, and managers
@@ -11,7 +11,7 @@ A comprehensive education platform backend built with Laravel, providing seamles
 - **Flexible Enrollment System**: Easy course enrollment and progress tracking
 - **Secure File Storage**: Built-in file handling for course materials and user profiles
 
-## 🔑 API Endpoints
+## <img src="./.github/assets/icon-api.svg" width="30" align="top" alt=""/> API Endpoints
 
 ### Authentication
 - `POST /api/register`: Create a new user account
@@ -63,7 +63,7 @@ A comprehensive education platform backend built with Laravel, providing seamles
 - `GET /api/courses/{courseId}/students`: List enrolled students
 - `PUT /api/courses/{courseId}/students/{userId}`: Update enrollment status
 
-## 🚀 Benefits
+## <img src="./.github/assets/icon-features.svg" width="30" align="top" alt=""/> Benefits
 
 - **Scalable Architecture**: Built on Laravel's robust framework for reliability
 - **Secure By Design**: Sanctum authentication for API security
@@ -72,7 +72,7 @@ A comprehensive education platform backend built with Laravel, providing seamles
 - **File Management**: Built-in handling for course materials and user profiles
 - **Extensible Design**: Easy to add new features and functionality
 
-## 🔮 Future Enhancements
+## <img src="./.github/assets/icon-roadmap.svg" width="30" align="top" alt=""/> Future Enhancements
 
 - **Analytics Dashboard**: Track student performance and course engagement
 - **Discussion Forums**: Create community spaces for course-related discussions
@@ -82,7 +82,7 @@ A comprehensive education platform backend built with Laravel, providing seamles
 - **Payment Gateway**: Implement premium course subscriptions
 - **Content Recommendation**: Smart course recommendations based on user preferences
 
-## 🧰 Tech Stack
+## <img src="./.github/assets/icon-tech.svg" width="30" align="top" alt=""/> Tech Stack
 
 - **Backend Framework**: Laravel 10+
 - **Authentication**: Laravel Sanctum
